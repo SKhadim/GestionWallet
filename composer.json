@@ -1,0 +1,13 @@
+{
+    "name": "app/gestion-wallet",
+    "description": "Application de gestion de wallet",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.0"
+    }
+}
